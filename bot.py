@@ -49,7 +49,7 @@ async def cmd_start(message: types.Message):
     users_db.add(message.from_user.id)
     await message.reply(
         f"Salom, {message.from_user.full_name}!\n"
-        f"11-sinf **Informatika** fanidan BSB va CHSB imtihonlariga tayyorgarlik botiga xush kelibsiz!\n\n"
+        f"10-sinf **Informatika** fanidan BSB va CHSB imtihonlariga tayyorgarlik botiga xush kelibsiz!\n\n"
         f"Kerakli bo'limni tanlang:",
         reply_markup=get_main_menu(),
         parse_mode="Markdown"
